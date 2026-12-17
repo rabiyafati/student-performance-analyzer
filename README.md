@@ -1,42 +1,40 @@
-# student-performance-analyzer-a
-
 # Student Performance Analyzer
 
-## Overview
+A Python notebook that turns student marks into averages, performance levels and charts.
 
-Student Performance Analyzer is a Python-based project designed to analyze student academic performance and explore patterns in educational data. It demonstrates how data analysis techniques can help organize information and generate meaningful insights into academic outcomes.
+![Student averages and subject averages](Screenshot%202026-10-26%20004641.png)
 
-## Features
+## What it does
 
-- Analyze student performance data.
-- Explore datasets using Python.
-- Perform exploratory data analysis (EDA).
-- Identify patterns and trends in academic results.
-- Visualize data to make findings easier to understand, where supported.
-- Use Jupyter Notebook for interactive analysis.
+- Calculates each student's average across Maths, Science and English
+- Gives each student a performance level
+- Finds the top student, the strongest subject and the subject needing most attention
+- Draws bar charts of student and subject averages
+- Accepts your own marks as a CSV file, and checks for missing columns, missing marks and marks outside 0 to 100
 
-## Technologies Used
+| Average | Level |
+|---|---|
+| 85 and above | Excellent |
+| 70 to 84.99 | Good |
+| 50 to 69.99 | Average |
+| Below 50 | Needs Improvement |
 
-- Python
-- Jupyter Notebook
-- Pandas and NumPy, where used
-- Matplotlib and Seaborn, where used
+## Try it
 
-## How to Run
+1. [Open the notebook in Google Colab](https://colab.research.google.com/github/rabiyafati/student-performance-analyzer/blob/main/student_performance_analyzer.ipynb).
+2. Run the cells in order.
+3. When asked for a file, upload [`sample_marks.csv`](sample_marks.csv) or your own CSV with the columns `Student`, `Maths`, `Science` and `English`.
 
-1. Clone or download this repository.
-2. Install Python and the required libraries.
-3. Open the Jupyter Notebook file.
-4. Run the notebook cells to explore the analysis.
+The upload step works only in Google Colab.
 
-## Learning Objectives
+## Built with
 
-This project helps develop practical skills in Python programming, data handling, exploratory data analysis, and interpreting educational datasets. It also provides a foundation for learning data science and machine learning.
+Python, pandas and Matplotlib
 
-## Future Improvements
+## Next steps
 
-Future enhancements may include interactive dashboards, additional data visualizations, machine learning-based performance predictions, and a web interface for presenting results.
+- Support any list of subjects
+- Test it on a larger, real dataset
+- Save the results as a report
 
-## Author
-
-Created as a learning project to develop Python and data analysis skills.
+All names and marks in this project are made up.
